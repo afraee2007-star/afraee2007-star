@@ -3,12 +3,12 @@
   <img src="./afraBanner.png" width="100%" alt="Afra GitHub Banner">
 </div>
 
-## Hi, I'm Afra 👋
+## About Me
 
-💻 Computer Engineering Student
+Computer Engineering Student.
 
-- Python Developer in Progress
-- Interested in AI & Web Development
-- Always learning, building and creating.
+- Aspiring Full-Stack Developer.
+- Learning Python.
+- Interested in AI and Web Development.
 
-**Build • Learn • Create 🚀**
+Code. Create. Enjoy.
